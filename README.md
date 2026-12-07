@@ -16,4 +16,4 @@ Here are some ideas to get you started:
 -->
 
 
-aku benci pak prabowo
+Web Developer at Yayasan Tunas Dayaloka
