@@ -12,7 +12,7 @@
 
 ---
 
-### ☕ Tentang Baristaa (About Me)
+### ☕ Tentang Barista (About Me)
 
 Halo, saya **Muhammad Rafi Rizqi** dari Depok, Jawa Barat — seorang **Web Developer di Yayasan Tunas Dayaloka** dan lulusan **S1 Teknik Informatika Universitas Pamulang**. 
 
