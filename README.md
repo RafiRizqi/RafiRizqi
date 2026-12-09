@@ -6,7 +6,7 @@
 <!-- TYPING EFFECT -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=E53935&center=true&vCenter=true&width=600&lines=Web+Developer+at+Yayasan+Tunas+Dayaloka+%E2%98%95;S1+Teknik+Informatika+UNPAM;Full-Stack+Web+%7C+React+%7C+TypeScript+%7C+PHP+%7C+MySQL;Ex-Ketua+Umum+HIMTIF+UNPAM+%7C+BNSP+Certified+(GARUDA)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=E53935&center=true&vCenter=true&width=600&line;S1+Teknik+Informatika+UNPAM;Full-Stack+Web+%7C+React+%7C+TypeScript+%7C+PHP+%7C+MySQL;Ex-Ketua+Umum+HIMTIF+UNPAM+%7C+BNSP+Certified+(GARUDA)" alt="Typing SVG" />
   </a>
 </p>
 
