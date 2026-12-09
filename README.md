@@ -6,7 +6,7 @@
 <!-- TYPING EFFECT -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=E53935&center=true&vCenter=true&width=600&line;S1+Teknik+Informatika+UNPAM;Full-Stack+Web+%7C+React+%7C+TypeScript+%7C+PHP+%7C+MySQL;Ex-Ketua+Umum+HIMTIF+UNPAM+%7C+BNSP+Certified+(GARUDA)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=E53935&center=true&vCenter=true&width=600&lines=Frontend+%26+Full-Stack+Web+Developer+%E2%98%95;S1+Teknik+Informatika+UNPAM+(IPK+3.46);React+%7C+TypeScript+%7C+Tailwind+CSS+%7C+PHP+%7C+MySQL;Ex-Ketua+Umum+HIMTIF+UNPAM+%7C+BNSP+Certified+(GARUDA)" alt="Typing SVG" />
   </a>
 </p>
 
@@ -14,7 +14,7 @@
 
 ### ☕ Tentang Barista (About Me)
 
-Halo, saya **Muhammad Rafi Rizqi** dari Depok, Jawa Barat — lulusan **S1 Teknik Informatika Universitas Pamulang**. 
+Halo, saya **Muhammad Rafi Rizqi** dari Depok, Jawa Barat — seorang **Web Developer** dan lulusan **S1 Teknik Informatika Universitas Pamulang (IPK 3.46)**.
 
 Layaknya meracik segelas *Kopi Kenangan Mantan*, saya membangun aplikasi web full-stack dengan takaran yang pas: antarmuka yang modern, logika sistem yang akurat, dan database yang terstruktur. Terbiasa bekerja dengan metodologi *Waterfall*, *Black Box Testing*, serta memanfaatkan *AI coding tools* untuk mempercepat pengembangan.
 
