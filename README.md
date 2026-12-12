@@ -14,7 +14,7 @@
 
 ### ☕ Tentang Barista (About Me)
 
-Halo, saya **Muhammad Rafi Rizqi** , Jawa Barat — seorang **Web Developer** dan lulusan **S1 Teknik Informatika Universitas Pamulang (IPK 3.46)**.
+Halo, saya **Muhammad Rafi Rizqi** dari Depok, Jawa Barat — seorang **Web Developer** dan lulusan **S1 Teknik Informatika Universitas Pamulang**.
 
 Layaknya meracik segelas *Kopi Kenangan Mantan*, saya membangun aplikasi web full-stack dengan takaran yang pas: antarmuka yang modern, logika sistem yang akurat, dan database yang terstruktur. Terbiasa bekerja dengan metodologi *Waterfall*, *Black Box Testing*, serta memanfaatkan *AI coding tools* untuk mempercepat pengembangan.
 
