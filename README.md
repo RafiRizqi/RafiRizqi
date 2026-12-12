@@ -85,7 +85,7 @@ Layaknya meracik segelas *Kopi Kenangan Mantan*, saya membangun aplikasi web ful
 
 <p align="center">
   <img height="165em" src="https://github-readme-stats.vercel.app/api?username=RafiRizqi&show_icons=true&bg_color=1A1A1A&title_color=E53935&text_color=F5EFE6&icon_color=C8102E&border_color=C8102E" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RafiRizqi&layout=compact&bg_color=1A1A1A&title_color=E53935&text_color=F5EFE6&border_color=C8102E" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RafiRizqi&layout=compact&langs_count=8&bg_color=1A1A1A&title_color=E53935&text_color=F5EFE6&border_color=C8102E" />
 </p>
 
 ---
