@@ -1,4 +1,3 @@
-<!-- HEADER BANNER: KOPI KENANGAN SIGNATURE RED & ESPRESSO -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A1A,55:8E1616,100:C8102E&height=210&section=header&text=Muhammad%20Rafi%20Rizqi&fontSize=46&fontColor=F5EFE6&fontAlignY=38&desc=Web%20Developer%20%7C%20Brewing%20Clean%20Code%20%E2%98%95%E2%9D%A4%EF%B8%8F&descAlignY=60&descSize=18" width="100%" />
 </p>
@@ -6,7 +5,7 @@
 <!-- TYPING EFFECT -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=E53935&center=true&vCenter=true&width=600&lines=Frontend+%26+Full-Stack+Web+Developer+%E2%98%95;S1+Teknik+Informatika+UNPAM;React+%7C+TypeScript+%7C+Tailwind+CSS+%7C+PHP+%7C+MySQL;Ex-Ketua+Umum+HIMTIF+UNPAM+%7C+BNSP+Certified+(GARUDA)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=E53935&center=true&vCenter=true&width=600&lines=Frontend+%26+Full-Stack+Web+Developer+%E2%98%95;S1+Teknik+Informatika+UNPAMM;React+%7C+TypeScript+%7C+Tailwind+CSS+%7C+PHP+%7C+MySQL;Ex-Ketua+Umum+HIMTIF+UNPAM+%7C+BNSP+Certified+(GARUDA)" alt="Typing SVG" />
   </a>
 </p>
 
