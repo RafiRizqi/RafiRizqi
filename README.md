@@ -56,7 +56,6 @@ Layaknya meracik segelas *Kopi Kenangan Mantan*, saya membangun aplikasi web ful
 <p align="left">
   <img src="https://img.shields.io/badge/Git-5C3D2E?style=for-the-badge&logo=git&logoColor=F5EFE6" />
   <img src="https://img.shields.io/badge/GitHub-5C3D2E?style=for-the-badge&logo=github&logoColor=F5EFE6" />
-  <img src="https://img.shields.io/badge/VS_Code-5C3D2E?style=for-the-badge&logo=visualstudiocode&logoColor=F5EFE6" />
   <img src="https://img.shields.io/badge/XAMPP-5C3D2E?style=for-the-badge&logo=xampp&logoColor=F5EFE6" />
   <img src="https://img.shields.io/badge/Antigravity_IDE-5C3D2E?style=for-the-badge&logo=openai&logoColor=F5EFE6" />
 </p>
