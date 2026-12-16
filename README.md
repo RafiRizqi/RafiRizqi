@@ -1,97 +1,163 @@
+<!-- ANIMATED WAVING HEADER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A1A,55:8E1616,100:C8102E&height=210&section=header&text=Muhammad%20Rafi%20Rizqi&fontSize=46&fontColor=F5EFE6&fontAlignY=38&desc=Web%20Developer%20%7C%20Brewing%20Clean%20Code%20%E2%98%95%E2%9D%A4%EF%B8%8F&descAlignY=60&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A1A,55:8E1616,100:C8102E&height=225&section=header&text=Muhammad%20Rafi%20Rizqi&fontSize=46&fontColor=F5EFE6&fontAlignY=35&desc=Full-Stack%20Web%20Developer%20%7C%20Brewing%20Clean%20Code%20%E2%98%95%E2%9D%A4%EF%B8%8F&descAlignY=57&descSize=18&animation=fadeIn" width="100%" />
 </p>
 
-<!-- TYPING EFFECT -->
+<!-- DYNAMIC TYPING HEADLINE -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=E53935&center=true&vCenter=true&width=600&lines=Frontend+%26+Full-Stack+Web+Developer+%E2%98%95;S1+Teknik+Informatika+Universitas+Pamulang;React+%7C+TypeScript+%7C+Tailwind+CSS+%7C+PHP+%7C+MySQL;Ex-Ketua+Umum+HIMTIF+UNPAM+%7C+BNSP+Certified+(GARUDA)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=E53935&center=true&vCenter=true&width=720&lines=Frontend+%26+Full-Stack+Web+Developer+%E2%98%95;S1+Teknik+Informatika+Universitas+Pamulang;React+%7C+TypeScript+%7C+Tailwind+CSS+%7C+PHP+%7C+MySQL;Ex-Ketua+Umum+HIMTIF+UNPAM+%7C+BNSP+Certified+(GARUDA)" alt="Typing SVG" />
   </a>
 </p>
 
----
-
-### ☕ Tentang Barista (About Me)
-
-Halo, saya **Muhammad Rafi Rizqi** dari Depok, Jawa Barat — seorang **Web Developer** dan lulusan **S1 Teknik Informatika Universitas Pamulang**.
-
-Layaknya meracik segelas *Kopi Kenangan Mantan*, saya membangun aplikasi web full-stack dengan takaran yang pas: antarmuka yang modern, logika sistem yang akurat, dan database yang terstruktur. Terbiasa bekerja dengan metodologi *Waterfall*, *Black Box Testing*, serta memanfaatkan *AI coding tools* untuk mempercepat pengembangan.
-
-<p align="left">
+<!-- ACTION BUTTONS & LIVE COUNTER -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=RafiRizqi&label=CUPS%20BREWED&color=C8102E&style=for-the-badge" alt="Profile Views" />
+  <a href="https://portfolio-rafirizqi.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Live_Showcase-8E1616?style=for-the-badge&logo=vercel&logoColor=F5EFE6" alt="Portfolio" />
+  </a>
   <a href="mailto:rafi02062003@gmail.com">
-    <img src="https://img.shields.io/badge/Email-C8102E?style=for-the-badge&logo=gmail&logoColor=F5EFE6" />
+    <img src="https://img.shields.io/badge/Email-Hire_Me-C8102E?style=for-the-badge&logo=gmail&logoColor=F5EFE6" alt="Email" />
   </a>
   <a href="https://instagram.com/rafirizqi_">
-    <img src="https://img.shields.io/badge/Instagram-@rafirizqi__-1A1A1A?style=for-the-badge&logo=instagram&logoColor=F5EFE6" />
-  </a>
-  <a href="https://github.com/RafiRizqi">
-    <img src="https://img.shields.io/badge/GitHub-RafiRizqi-5C3D2E?style=for-the-badge&logo=github&logoColor=F5EFE6" />
+    <img src="https://img.shields.io/badge/Instagram-@rafirizqi__-1A1A1A?style=for-the-badge&logo=instagram&logoColor=F5EFE6" alt="Instagram" />
   </a>
 </p>
 
----
-
-### 📜 Menu Hari Ini (Tech Stack)
-
-**Frontend (Signature Red)**
-<p align="left">
-  <img src="https://img.shields.io/badge/JavaScript-C8102E?style=for-the-badge&logo=javascript&logoColor=F5EFE6" />
-  <img src="https://img.shields.io/badge/TypeScript-C8102E?style=for-the-badge&logo=typescript&logoColor=F5EFE6" />
-  <img src="https://img.shields.io/badge/React.js-C8102E?style=for-the-badge&logo=react&logoColor=F5EFE6" />
-  <img src="https://img.shields.io/badge/Vite-C8102E?style=for-the-badge&logo=vite&logoColor=F5EFE6" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-C8102E?style=for-the-badge&logo=tailwindcss&logoColor=F5EFE6" />
-  <img src="https://img.shields.io/badge/Bootstrap-C8102E?style=for-the-badge&logo=bootstrap&logoColor=F5EFE6" />
-  <img src="https://img.shields.io/badge/HTML5-C8102E?style=for-the-badge&logo=html5&logoColor=F5EFE6" />
-  <img src="https://img.shields.io/badge/CSS3-C8102E?style=for-the-badge&logo=css3&logoColor=F5EFE6" />
+<!-- BLINKING LASER DIVIDER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1A1A1A,50:C8102E,100:1A1A1A&height=3&animation=blinking" width="100%" />
 </p>
 
-**Backend & Database (Espresso Dark)**
-<p align="left">
-  <img src="https://img.shields.io/badge/PHP_Native-1A1A1A?style=for-the-badge&logo=php&logoColor=F5EFE6" />
-  <img src="https://img.shields.io/badge/MySQL-1A1A1A?style=for-the-badge&logo=mysql&logoColor=F5EFE6" />
-  <img src="https://img.shields.io/badge/REST_API-1A1A1A?style=for-the-badge&logo=postman&logoColor=F5EFE6" />
-</p>
+<!-- BENTO GRID: BARISTA BIO (LEFT) + LIVE STREAK DASHBOARD (RIGHT) -->
+<table>
+  <tr>
+    <td width="54%" valign="top">
+      <h3>☕ Tentang Barista</h3>
+      <p>
+        Halo, saya <b>Muhammad Rafi Rizqi</b> dari Depok, Jawa Barat — seorang <b>Web Developer</b> dan lulusan <b>S1 Teknik Informatika Universitas Pamulang</b>.
+      </p>
+      <p>
+        Layaknya meracik segelas <i>Kopi Kenangan Mantan</i>, saya membangun aplikasi web full-stack dengan takaran presisi: antarmuka modern, logika sistem akurat, dan struktur database yang rapi.
+      </p>
+      <a href="https://git.io/typing-svg">
+        <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=2500&pause=1100&color=F5EFE6&background=1A1A1A&vCenter=true&width=440&height=36&lines=%F0%9F%92%BB+Now+Brewing%3A+Full-Stack+Web+%26+Modern+UI;%E2%9A%A1+Stack%3A+React+%2B+TypeScript+%2B+PHP+%2B+MySQL;%F0%9F%8E%AF+Status%3A+Open+for+Roles+%26+Collaboration" alt="Now Brewing" />
+      </a>
+    </td>
+    <td width="46%" valign="middle" align="center">
+      <img src="https://streak-stats.demolab.com/?user=RafiRizqi&background=1A1A1A&border=C8102E&stroke=5C3D2E&ring=E53935&fire=C8102E&currStreakNum=F5EFE6&sideNums=F5EFE6&currStreakLabel=E53935&sideLabels=F5EFE6&dates=D7CCC8" width="100%" alt="GitHub Streak" />
+    </td>
+  </tr>
+</table>
 
-**Tools & Workflow (Caramel Roast)**
-<p align="left">
-  <img src="https://img.shields.io/badge/Git-5C3D2E?style=for-the-badge&logo=git&logoColor=F5EFE6" />
-  <img src="https://img.shields.io/badge/GitHub-5C3D2E?style=for-the-badge&logo=github&logoColor=F5EFE6" />
-  <img src="https://img.shields.io/badge/XAMPP-5C3D2E?style=for-the-badge&logo=xampp&logoColor=F5EFE6" />
-  <img src="https://img.shields.io/badge/Antigravity_IDE-5C3D2E?style=for-the-badge&logo=openai&logoColor=F5EFE6" />
-</p>
+<br/>
 
----
-
-### 🧋 Racikan Spesial (Featured Projects)
-
-| Menu (Proyek) | Deskripsi & Dampak | Komposisi (Tech Stack) |
-| :--- | :--- | :--- |
-| **SPK Siswa Berprestasi (SDN 3 Way Laga)** | Aplikasi web Sistem Pendukung Keputusan end-to-end menggunakan metode **TOPSIS** (normalisasi, matriks keputusan, hingga ranking akhir) untuk menggantikan seleksi manual yang rawan bias. | `PHP Native` `MySQL` `HTML/CSS/JS` `TOPSIS` |
-| **SIM Inventaris (CV. Barokah Sedaya Usaha)** | Sistem manajemen inventaris berbasis web dengan pembaruan stok otomatis, dashboard pencarian/filter, serta ekspor laporan **Excel/PDF** yang lulus *Black Box Testing*. | `PHP Native` `MySQL` `XAMPP` `Waterfall` |
-
----
-
-### 🏆 Pengalaman & Sertifikasi
-
-- 👑 **Ketua Umum HIMTIF Universitas Pamulang** *(Feb 2025 – Feb 2026)* — Memimpin 30 pengurus & 60 anggota, merealisasikan 10+ program kerja (100% realisasi) termasuk Hackathon 3 hari.
-- 🏅 **Sertifikasi Kompetensi BNSP (Skema Pemrograman)** — Predikat **GARUDA** oleh LSP Universitas Pamulang.
-- 🎓 **Kampus Mengajar Angkatan 7 (Kemendikbudristek)** *(Feb – Jun 2024)* — Mendukung literasi, numerasi, dan digitalisasi administrasi di SDN 3 Way Laga.
-
----
-
-### 📊 Catatan Seduhan (GitHub Stats)
+<!-- MODERN DOCK ICON BAR -->
+<h3 align="center">📜 Menu & Peralatan Racik (Tech Stack)</h3>
 
 <p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=RafiRizqi&show_icons=true&bg_color=1A1A1A&title_color=E53935&text_color=F5EFE6&icon_color=C8102E&border_color=C8102E" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RafiRizqi&layout=compact&langs_count=8&bg_color=1A1A1A&title_color=E53935&text_color=F5EFE6&border_color=C8102E" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,vite,tailwind,bootstrap,html,css&theme=dark&perline=9" alt="Frontend Stack" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=php,nodejs,mysql,postman,git,github,vscode&theme=dark&perline=7" alt="Backend & Tools" />
+  </a>
 </p>
 
----
+<!-- INTERACTIVE COLLAPSIBLE WORKFLOW -->
+<details align="center">
+  <summary><b>🔍 Klik untuk melihat detail komposisi & metodologi kerja</b></summary>
+  <br/>
+  <table>
+    <tr>
+      <th>Kategori</th>
+      <th>Komposisi</th>
+    </tr>
+    <tr>
+      <td><b>Frontend (Signature Red)</b></td>
+      <td>JavaScript (ES6+), TypeScript, React.js, Next.js, Vite, Tailwind CSS, Bootstrap, HTML5, CSS3</td>
+    </tr>
+    <tr>
+      <td><b>Backend & DB (Espresso Dark)</b></td>
+      <td>PHP Native, Node.js, MySQL, REST API</td>
+    </tr>
+    <tr>
+      <td><b>Workflow & QA (Caramel Roast)</b></td>
+      <td>Git, GitHub, XAMPP, VS Code, Antigravity IDE, Waterfall Methodology, Black Box Testing</td>
+    </tr>
+  </table>
+</details>
+
+<br/>
+
+<!-- FEATURED PROJECTS: 2-COLUMN SHOWCASE CARDS -->
+<h3 align="center">🧋 Racikan Spesial (Featured Projects)</h3>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎯 SPK Siswa Berprestasi — SDN 3 Way Laga</h4>
+      <p>
+        Aplikasi web <b>Sistem Pendukung Keputusan</b> end-to-end berbasis metode <b>TOPSIS</b> (normalisasi, matriks keputusan terbobot, hingga perankingan otomatis) untuk menggantikan seleksi manual yang rawan bias.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/PHP_Native-1A1A1A?style=flat-square&logo=php&logoColor=F5EFE6" />
+        <img src="https://img.shields.io/badge/MySQL-C8102E?style=flat-square&logo=mysql&logoColor=F5EFE6" />
+        <img src="https://img.shields.io/badge/Algoritma_TOPSIS-5C3D2E?style=flat-square" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📦 SIM Inventaris — CV. Barokah Sedaya Usaha</h4>
+      <p>
+        Sistem informasi manajemen stok berbasis web dengan pembaruan inventaris otomatis, fitur pencarian & filter cepat, serta ekspor laporan <b>Excel/PDF</b> yang telah lulus uji <i>Black Box Testing</i>.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/PHP_Native-1A1A1A?style=flat-square&logo=php&logoColor=F5EFE6" />
+        <img src="https://img.shields.io/badge/MySQL-C8102E?style=flat-square&logo=mysql&logoColor=F5EFE6" />
+        <img src="https://img.shields.io/badge/Export_Excel%2FPDF-5C3D2E?style=flat-square" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- EXPERIENCE & CERTIFICATION -->
+<h3>🏆 Rekam Jejak & Sertifikasi</h3>
+
+- 👑 **Ketua Umum HIMTIF Universitas Pamulang** *(Feb 2025 – Feb 2026)* — Memimpin 30 pengurus & 60 anggota dengan **100% realisasi** (10+ program kerja termasuk Hackathon 3 hari).
+- 🏅 **Sertifikasi Kompetensi BNSP (Skema Pemrograman)** — Meraih predikat **GARUDA** melalui LSP Universitas Pamulang.
+- 🎓 **Kampus Mengajar Angkatan 7 (Kemendikbudristek)** *(Feb – Jun 2024)* — Penguatan literasi, numerasi, dan digitalisasi administrasi sekolah di SDN 3 Way Laga.
+
+<br/>
+
+<!-- BLINKING LASER DIVIDER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1A1A1A,50:C8102E,100:1A1A1A&height=3&animation=blinking" width="100%" />
+</p>
+
+<!-- LIVE COMMIT ACTIVITY WAVE + STATS -->
+<h3 align="center">📊 Espresso Extraction Curve (GitHub Analytics)</h3>
 
 <p align="center">
-  <i>"Kopi bisa dingin, kenangan bisa lewat, tapi commit history tetap abadi."</i> ☕❤️
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=RafiRizqi&bg_color=1A1A1A&color=F5EFE6&line=C8102E&point=E53935&area=true&area_color=8E1616&border_color=5C3D2E&custom_title=Grafik%20Seduhan%20Kontribusi%20Harian" width="100%" alt="Activity Graph" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A1A,55:8E1616,100:C8102E&height=100&section=footer" width="100%" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=RafiRizqi&show_icons=true&bg_color=1A1A1A&title_color=E53935&text_color=F5EFE6&icon_color=C8102E&border_color=C8102E" alt="GitHub Stats" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RafiRizqi&layout=compact&langs_count=8&bg_color=1A1A1A&title_color=E53935&text_color=F5EFE6&border_color=C8102E" alt="Top Languages" />
+</p>
+
+<!-- DYNAMIC QUOTE TICKER -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&style=italic&size=14&duration=3500&pause=1500&color=C8102E&center=true&vCenter=true&width=860&lines=%22Kopi+bisa+dingin%2C+kenangan+bisa+lewat%2C+tapi+commit+history+tetap+abadi.%22+%E2%98%95%E2%9D%A4%EF%B8%8F;%22Clean+code+is+like+a+good+espresso+%E2%80%94+strong%2C+focused%2C+and+zero+bitterness.%22+%F0%9F%9A%80" alt="Closing Quote" />
+  </a>
+</p>
+
+<!-- ANIMATED WAVING FOOTER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A1A,55:8E1616,100:C8102E&height=115&section=footer&animation=fadeIn" width="100%" />
 </p>
