@@ -6,7 +6,7 @@
 <!-- DYNAMIC TYPING HEADLINE -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=E53935&center=true&vCenter=true&width=760&lines=Frontend+%26+Full-Stack+Web+Developer+%E2%98%95;S1+Teknik+Informatika+Universitas+Pamulang;React+%7C+TypeScript+%7C+Tailwind+CSS+%7C+Go+%7C+PHP+%7C+MySQL;Ex-Ketua+Umum+HIMTIF+UNPAM+%7C+BNSP+Certified+(GARUDA)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=E53935&center=true&vCenter=true&width=760&lines=Frontend+%26+Full-Stack+Web+Developer+%E2%98%95;S1+Teknik+Informatika+Universitas+Pamulang;React+%7C+TypeScript+%7C+Tailwind+CSS+%7C+Python+%7C+Go+%7C+PHP+%7C+MySQL;Ex-Ketua+Umum+HIMTIF+UNPAM+%7C+BNSP+Certified+(GARUDA)" alt="Typing SVG" />
   </a>
 </p>
 
@@ -38,10 +38,10 @@
         Halo, saya <b>Muhammad Rafi Rizqi</b> dari Depok, Jawa Barat — seorang <b>Web Developer</b> dan lulusan <b>S1 Teknik Informatika Universitas Pamulang</b>.
       </p>
       <p>
-        Layaknya meracik segelas <i>Kopi Kenangan Mantan</i>, saya membangun aplikasi web full-stack dan developer tools dengan takaran presisi: antarmuka modern, logika sistem akurat, dan struktur kode yang rapi.
+        Layaknya meracik segelas <i>Kopi Kenangan Mantan</i>, saya membangun aplikasi web full-stack, developer tools, dan asisten AI desktop dengan takaran presisi: antarmuka modern, logika sistem akurat, dan struktur kode yang rapi.
       </p>
       <a href="https://git.io/typing-svg">
-        <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=2500&pause=1100&color=F5EFE6&background=1A1A1A&vCenter=true&width=440&height=36&lines=%F0%9F%92%BB+Now+Brewing%3A+Full-Stack+Web+%26+Go+CLI+Tools;%E2%9A%A1+Stack%3A+React+%2B+TypeScript+%2B+Go+%2B+PHP+%2B+MySQL;%F0%9F%8E%AF+Status%3A+Open+for+Roles+%26+Collaboration" alt="Now Brewing" />
+        <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=2500&pause=1100&color=F5EFE6&background=1A1A1A&vCenter=true&width=440&height=36&lines=%F0%9F%92%BB+Now+Brewing%3A+Full-Stack+Web%2C+Go+CLI+%26+AI+Desktop+Assistant;%E2%9A%A1+Stack%3A+React+%2B+TypeScript+%2B+Python+%2B+Go+%2B+PHP+%2B+MySQL;%F0%9F%8E%AF+Status%3A+Open+for+Roles+%26+Collaboration" alt="Now Brewing" />
       </a>
     </td>
     <td width="46%" valign="middle" align="center">
@@ -62,7 +62,7 @@
 </p>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=go,php,nodejs,mysql,postman,git,github,vscode&theme=dark&perline=8" alt="Backend & Tools" />
+    <img src="https://skillicons.dev/icons?i=py,go,php,nodejs,mysql,sqlite,postman,git,github,vscode&theme=dark&perline=10" alt="Backend & Tools" />
   </a>
 </p>
 
@@ -80,8 +80,8 @@
       <td>JavaScript (ES6+), TypeScript, React.js, Next.js, Vite, Tailwind CSS, Bootstrap, HTML5, CSS3</td>
     </tr>
     <tr>
-      <td><b>Backend & DB (Espresso Dark)</b></td>
-      <td>Go (CLI & Concurrency), PHP Native, Node.js, MySQL, REST API</td>
+      <td><b>Backend, AI & DB (Espresso Dark)</b></td>
+      <td>Python (AI & Automation), Go (CLI & Concurrency), PHP Native, Node.js, MySQL, SQLite, REST API</td>
     </tr>
     <tr>
       <td><b>Workflow & QA (Caramel Roast)</b></td>
@@ -121,7 +121,7 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h4>⚡ <a href="https://github.com/RafiRizqi/devrun">devrun — Parallel DAG Task Runner & Environment Doctor (Go CLI)</a></h4>
       <p>
         CLI tool cross-platform berbasis <b>Go</b> untuk memvalidasi kesiapan environment proyek (<i>tools + semver, env vars, files, TCP ports, custom commands</i>) sekaligus menjalankan task proyek secara paralel berbasis <b>DAG dependency</b> dengan deteksi siklus, live log ber-prefix thread-safe, dan penghentian bersih <i>process tree</i>.
@@ -131,6 +131,18 @@
         <img src="https://img.shields.io/badge/Cobra_CLI-C8102E?style=flat-square" />
         <img src="https://img.shields.io/badge/Concurrency_%26_DAG-5C3D2E?style=flat-square" />
         <img src="https://img.shields.io/badge/Unit_Tested-8E1616?style=flat-square" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎙️ <a href="https://github.com/RafiRizqi/june-aspri">June — Headless Windows AI Personal Assistant (Python)</a></h4>
+      <p>
+        Asisten pribadi AI desktop berbasis arsitektur <i>headless</i> modular (100% Free Tier): deteksi wake word offline dengan <b>Vosk</b>, transkripsi <b>Groq Whisper</b>, otak <b>Google Gemini</b> dengan <i>function calling</i> sistem Windows (buka/tutup app, website, cek waktu, &amp; voice shutdown), suara <b>Edge-TTS</b>, serta memori <b>SQLite</b> dan log Markdown harian.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-1A1A1A?style=flat-square&logo=python&logoColor=F5EFE6" />
+        <img src="https://img.shields.io/badge/Gemini_%26_Groq-C8102E?style=flat-square" />
+        <img src="https://img.shields.io/badge/Vosk_Wake_Word-5C3D2E?style=flat-square" />
+        <img src="https://img.shields.io/badge/SQLite_%26_Edge--TTS-8E1616?style=flat-square" />
       </p>
     </td>
   </tr>
