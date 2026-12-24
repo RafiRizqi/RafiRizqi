@@ -1,5 +1,7 @@
 <!-- ANIMATED WAVING HEADER -->
-
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A1A,55:8E1616,100:C8102E&height=225&section=header&text=Muhammad%20Rafi%20Rizqi&fontSize=46&fontColor=F5EFE6&fontAlignY=35&desc=Full-Stack%20Web%20Developer%20%7C%20Brewing%20Clean%20Code%20%E2%98%95%E2%9D%A4%EF%B8%8F&descAlignY=57&descSize=18&animation=fadeIn" width="100%" />
+</p>
 <!-- DYNAMIC TYPING HEADLINE -->
 <p align="center">
   <a href="https://git.io/typing-svg">
