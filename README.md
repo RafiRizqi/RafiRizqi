@@ -12,7 +12,7 @@
 <!-- ACTION BUTTONS & LIVE COUNTER -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=RafiRizqi&label=CUPS%20BREWED&color=C8102E&style=for-the-badge" alt="Profile Views" />
-  <a href="https://portfolio-rafirizqi.vercel.app">
+  <a href="https://portfolio-rafirizqi.">
     <img src="https://img.shields.io/badge/Portfolio-Live_Showcase-8E1616?style=for-the-badge&logo=vercel&logoColor=F5EFE6" alt="Portfolio" />
   </a>
   <a href="mailto:rafi02062003@gmail.com">
