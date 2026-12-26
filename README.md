@@ -8,18 +8,7 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=RafiRizqi&label=CUPS%20BREWED&color=C8102E&style=for-the-badge" alt="Profile Views" />
-  <a href="https://portfolio-rafirizqi.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-Live_Showcase-8E1616?style=for-the-badge&logo=vercel&logoColor=F5EFE6" alt="Portfolio" />
-  </a>
-  <a href="mailto:rafi02062003@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Hire_Me-C8102E?style=for-the-badge&logo=gmail&logoColor=F5EFE6" alt="Email" />
-  </a>
-  <a href="https://instagram.com/rafirizqi_">
-    <img src="https://img.shields.io/badge/Instagram-@rafirizqi__-1A1A1A?style=for-the-badge&logo=instagram&logoColor=F5EFE6" alt="Instagram" />
-  </a>
-</p>
+
 
 <!-- BLINKING LASER DIVIDER -->
 <p align="center">
