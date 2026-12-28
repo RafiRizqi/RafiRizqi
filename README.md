@@ -48,7 +48,6 @@
 
 <br/>
 
-<!-- MODERN DOCK ICON BAR -->
 <h3 align="center">📜 Menu & Peralatan Racik (Tech Stack)</h3>
 
 <p align="center">
