@@ -60,7 +60,6 @@
   </a>
 </p>
 
-<!-- INTERACTIVE COLLAPSIBLE WORKFLOW -->
 <details align="center">
   <summary><b>🔍 Klik untuk melihat detail komposisi & metodologi kerja</b></summary>
   <br/>
