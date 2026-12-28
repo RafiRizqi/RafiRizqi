@@ -2,11 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A1A,55:8E1616,100:C8102E&height=225&section=header&text=Muhammad%20Rafi%20Rizqi&fontSize=46&fontColor=F5EFE6&fontAlignY=35&desc=Full-Stack%20Web%20Developer%20%7C%20Brewing%20Clean%20Code%20%E2%98%95%E2%9D%A4%EF%B8%8F&descAlignY=57&descSize=18&animation=fadeIn" width="100%" />
 </p>
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=E53935&center=true&vCenter=true&width=790&lines=Frontend+%26+Full-Stack+Web+Developer+%E2%98%95;S1+Teknik+Informatika+Universitas+Pamulang;React+%7C+TypeScript+%7C+Express.js+%7C+Go+%7C+PHP+%7C+PostgreSQL+%26+MySQL;Ex-Ketua+Umum+HIMTIF+UNPAM+%7C+BNSP+Certified+(GARUDA)" alt="Typing SVG" />
-  </a>
-</p>
+
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=RafiRizqi&label=CUPS%20BREWED&color=C8102E&style=for-the-badge" alt="Profile Views" />
