@@ -1,10 +1,12 @@
+<!-- ANIMATED WAVING HEADER -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A1A,55:8E1616,100:C8102E&height=225&section=header&text=Muhammad%20Rafi%20Rizqi&fontSize=46&fontColor=F5EFE6&fontAlignY=35&desc=Full-Stack%20Web%20Developer%20%7C%20Brewing%20Clean%20Code%20%E2%98%95%E2%9D%A4%EF%B8%8F&descAlignY=57&descSize=18&animation=fadeIn" width="100%" />
 </p>
 
+<!-- DYNAMIC TYPING HEADLINE -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=E53935&center=true&vCenter=true&width=720&lines=Frontend+%26+Full-Stack+Web+Developer+%E2%98%95;S1+Teknik+Informatika+Universitas+Pamulang;React+%7C+TypeScript+%7C+Tailwind+CSS+%7C+PHP+%7C+MySQL;Ex-Ketua+Umum+HIMTIF+UNPAM+%7C+BNSP+Certified+(GARUDA)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=E53935&center=true&vCenter=true&width=790&lines=Frontend+%26+Full-Stack+Web+Developer+%E2%98%95;S1+Teknik+Informatika+Universitas+Pamulang;React+%7C+TypeScript+%7C+Express.js+%7C+Go+%7C+PHP+%7C+PostgreSQL+%26+MySQL;Ex-Ketua+Umum+HIMTIF+UNPAM+%7C+BNSP+Certified+(GARUDA)" alt="Typing SVG" />
   </a>
 </p>
 
@@ -36,10 +38,10 @@
         Halo, saya <b>Muhammad Rafi Rizqi</b> dari Depok, Jawa Barat — seorang <b>Web Developer</b> dan lulusan <b>S1 Teknik Informatika Universitas Pamulang</b>.
       </p>
       <p>
-        Layaknya meracik segelas <i>Kopi Kenangan Mantan</i>, saya membangun aplikasi web full-stack dengan takaran presisi: antarmuka modern, logika sistem akurat, dan struktur database yang rapi.
+        Layaknya meracik segelas <i>Kopi Kenangan Mantan</i>, saya membangun aplikasi web full-stack dan developer tools dengan takaran presisi: antarmuka modern, logika sistem akurat, dan struktur kode yang rapi.
       </p>
       <a href="https://git.io/typing-svg">
-        <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=2500&pause=1100&color=F5EFE6&background=1A1A1A&vCenter=true&width=440&height=36&lines=%F0%9F%92%BB+Now+Brewing%3A+Full-Stack+Web+%26+Modern+UI;%E2%9A%A1+Stack%3A+React+%2B+TypeScript+%2B+PHP+%2B+MySQL;%F0%9F%8E%AF+Status%3A+Open+for+Roles+%26+Collaboration" alt="Now Brewing" />
+        <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=2500&pause=1100&color=F5EFE6&background=1A1A1A&vCenter=true&width=440&height=36&lines=%F0%9F%92%BB+Now+Brewing%3A+Full-Stack+Web+%26+Go+CLI+Tools;%E2%9A%A1+Stack%3A+React+%2B+TS+%2B+Express+%2B+Go+%2B+SQL;%F0%9F%8E%AF+Status%3A+Open+for+Roles+%26+Collaboration" alt="Now Brewing" />
       </a>
     </td>
     <td width="46%" valign="middle" align="center">
@@ -60,7 +62,7 @@
 </p>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=php,nodejs,mysql,postman,git,github,vscode&theme=dark&perline=7" alt="Backend & Tools" />
+    <img src="https://skillicons.dev/icons?i=go,nodejs,express,php,postgres,sqlite,mysql,postman,git,github,vscode&theme=dark&perline=11" alt="Backend & Tools" />
   </a>
 </p>
 
@@ -79,21 +81,47 @@
     </tr>
     <tr>
       <td><b>Backend & DB (Espresso Dark)</b></td>
-      <td>PHP Native, Node.js, MySQL, REST API</td>
+      <td>Go (CLI & Concurrency), Node.js, Express.js, PHP Native, PostgreSQL (Neon), SQLite, MySQL, REST API, SSE</td>
     </tr>
     <tr>
       <td><b>Workflow & QA (Caramel Roast)</b></td>
-      <td>Git, GitHub, XAMPP, VS Code, Antigravity IDE, Waterfall Methodology, Black Box Testing</td>
+      <td>Git, GitHub, Vercel, XAMPP, VS Code, Antigravity IDE, Waterfall Methodology, Black Box & Unit Testing</td>
     </tr>
   </table>
 </details>
 
 <br/>
 
-<!-- FEATURED PROJECTS: 2-COLUMN SHOWCASE CARDS -->
+<!-- FEATURED PROJECTS: 2x2 SHOWCASE CARDS -->
 <h3 align="center">🧋 Racikan Spesial (Featured Projects)</h3>
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎓 <a href="https://github.com/RafiRizqi/web-lms">RafiHub — Web Learning Management System</a></h4>
+      <p>
+        Aplikasi <b>LMS</b> berbasis kelas/angkatan dengan RBAC (Admin, Guru, Siswa), absensi mandiri/manual, <b>Kuis Online</b> (timer server & auto-grading), <b>Rapor Digital</b> (ekspor CSV/PDF), serta notifikasi real-time (<b>SSE</b>).
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/React_%2B_TS-1A1A1A?style=flat-square&logo=react&logoColor=F5EFE6" />
+        <img src="https://img.shields.io/badge/Express.js-C8102E?style=flat-square&logo=express&logoColor=F5EFE6" />
+        <img src="https://img.shields.io/badge/Postgres_%2F_SQLite-5C3D2E?style=flat-square&logo=postgresql&logoColor=F5EFE6" />
+        <img src="https://img.shields.io/badge/Real--time_SSE-8E1616?style=flat-square" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>⚡ <a href="https://github.com/RafiRizqi/devrun">devrun — DAG Task Runner & Env Doctor (Go)</a></h4>
+      <p>
+        CLI tool cross-platform berbasis <b>Go</b> untuk validasi kesiapan environment proyek (<i>tools, env, files, TCP ports</i>) serta eksekusi task paralel berbasis <b>DAG dependency</b> dengan deteksi siklus & live log <i>thread-safe</i>.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Go-1A1A1A?style=flat-square&logo=go&logoColor=F5EFE6" />
+        <img src="https://img.shields.io/badge/Cobra_CLI-C8102E?style=flat-square" />
+        <img src="https://img.shields.io/badge/Concurrency_%26_DAG-5C3D2E?style=flat-square" />
+        <img src="https://img.shields.io/badge/Unit_Tested-8E1616?style=flat-square" />
+      </p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>🎯 SPK Siswa Berprestasi — SDN 3 Way Laga</h4>
@@ -145,7 +173,7 @@
 
 <p align="center">
   <img height="170em" src="https://github-readme-stats.vercel.app/api?username=RafiRizqi&show_icons=true&bg_color=1A1A1A&title_color=E53935&text_color=F5EFE6&icon_color=C8102E&border_color=C8102E" alt="GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RafiRizqi&layout=compact&langs_count=8&bg_color=1A1A1A&title_color=E53935&text_color=F5EFE6&border_color=C8102E" alt="Top Languages" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RafiRizqi&layout=compact&langs_count=8&bg_color=1A1A1A&title_color=E53935&text_color=F5EFE6&icon_color=C8102E&border_color=C8102E" alt="Top Languages" />
 </p>
 
 <!-- DYNAMIC QUOTE TICKER -->
