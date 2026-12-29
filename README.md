@@ -176,7 +176,6 @@
   </a>
 </p>
 
-<!-- ANIMATED WAVING FOOTER -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A1A,55:8E1616,100:C8102E&height=115&section=footer&animation=fadeIn" width="100%" />
 </p>
