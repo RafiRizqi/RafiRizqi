@@ -169,7 +169,6 @@
   <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RafiRizqi&layout=compact&langs_count=8&bg_color=1A1A1A&title_color=E53935&text_color=F5EFE6&icon_color=C8102E&border_color=C8102E" alt="Top Languages" />
 </p>
 
-<!-- DYNAMIC QUOTE TICKER -->
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&style=italic&size=14&duration=3500&pause=1500&color=C8102E&center=true&vCenter=true&width=860&lines=%22Kopi+bisa+dingin%2C+kenangan+bisa+lewat%2C+tapi+commit+history+tetap+abadi.%22+%E2%98%95%E2%9D%A4%EF%B8%8F;%22Clean+code+is+like+a+good+espresso+%E2%80%94+strong%2C+focused%2C+and+zero+bitterness.%22+%F0%9F%9A%80" alt="Closing Quote" />
