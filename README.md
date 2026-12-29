@@ -143,7 +143,6 @@
 
 <br/>
 
-<!-- EXPERIENCE & CERTIFICATION -->
 <h3>🏆 Rekam Jejak & Sertifikasi</h3>
 
 - 👑 **Ketua Umum HIMTIF Universitas Pamulang** *(Feb 2025 – Feb 2026)* — Memimpin 30 pengurus & 60 anggota dengan **100% realisasi** (10+ program kerja termasuk Hackathon 3 hari).
