@@ -151,7 +151,6 @@
 
 <br/>
 
-<!-- BLINKING LASER DIVIDER -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1A1A1A,50:C8102E,100:1A1A1A&height=3&animation=blinking" width="100%" />
 </p>
